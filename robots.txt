@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brboralo01-lgtm.github.io/MUSTO-STUDIO/sitemap.xml
